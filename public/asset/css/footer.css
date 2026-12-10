@@ -1,0 +1,74 @@
+/* ================= FOOTER ================= */
+.kk-footer {
+    width: 100%;
+    background: linear-gradient(90deg, #05558E, #5A8196);
+    color: #fff;
+    padding: 40px 20px 20px 20px;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.kk-footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.kk-footer-left h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.kk-footer-left p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.kk-footer-right h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.kk-footer-contacts {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.kk-footer-contact-card {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.kk-footer-contact-card img {
+    width: 32px;
+    height: 32px;
+}
+
+.kk-footer-contact-card:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+.kk-footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .kk-footer-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
